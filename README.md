@@ -15,6 +15,7 @@ Quantas vendas um curso precisa para atingir uma meta de faturamento? Criei uma 
 
 | Projeto | O que desenvolvi |
 | --- | --- |
+| [Lanterna Roxa](https://github.com/GabrielPlagensS/TMDB) | Criei um catálogo de filmes e séries com busca, trailers e uma lista para assistir depois. [Explorar o catálogo ↗](https://lanternaroxa.vercel.app) |
 | [Pirate Battle](https://github.com/GabrielPlagensS/Pirate-battle) | Integrei o jogo em PixiJS às telas de menu, pausa, resultados e ranking com React e TypeScript. |
 | [Portfólio pessoal](https://github.com/GabrielPlagensS/Portifolio) | Criei componentes reutilizáveis e adaptei a navegação para celulares e computadores com TypeScript e Tailwind CSS. |
 
@@ -24,3 +25,15 @@ Quantas vendas um curso precisa para atingir uma meta de faturamento? Criei uma 
 - **Prefeitura de Ijuí · Estágio em TI, Secretaria Municipal de Educação** — Por dois anos, dei suporte aos usuários dos sistemas da secretaria e ajudei a resolver problemas técnicos.
 
 No meu **TCC**, investigo como modelos de processamento de linguagem natural identificam diferentes formas de discurso de ódio em publicações em português.
+
+
+## Projetos por categoria
+
+| Área | Repositórios |
+| --- | --- |
+| **Full-stack** | [Simulador de receitas](https://github.com/GabrielPlagensS/Simulador_de_receitas) |
+| **Front-end** | [Portfólio](https://github.com/GabrielPlagensS/Portifolio) · [Lanterna Roxa (TMDB)](https://github.com/GabrielPlagensS/TMDB) |
+| **Dados** | [Ciência de dados](https://github.com/GabrielPlagensS/ciencia_de_dados) · [Tratamento de dados](https://github.com/GabrielPlagensS/Tratamento_de_dados) |
+| **Jogos** | [Pirate Battle](https://github.com/GabrielPlagensS/Pirate-battle) · [Pygame](https://github.com/GabrielPlagensS/Pygame) · [Jogo de Quarta](https://github.com/GabrielPlagensS/Jogo-de-quarta) |
+| **JavaScript** | [Projetos em JavaScript](https://github.com/GabrielPlagensS/Projetos-em-java-script) · [Aula de JavaScript](https://github.com/GabrielPlagensS/Aula-de-JavaScript) |
+| **Outros projetos** | [Tchê Peppers Alfa](https://github.com/GabrielPlagensS/tche-peppers-alfa) · [README deste perfil](https://github.com/GabrielPlagensS/GabrielPlagensS) |
